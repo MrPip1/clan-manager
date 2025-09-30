@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🎮 ClanForge - Gaming Clan Management Platform
 
 A modern, feature-rich gaming clan management platform built with Next.js, TypeScript, and Tailwind CSS. Specifically designed for **dredark.io** but adaptable to any gaming community.
@@ -223,3 +224,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ---
 
 **Built with ❤️ for the gaming community**
+=======
+# clan-manager
+>>>>>>> 1ef89737ffbcf4d0ddcbd5ef3c2aca097c9d3ac6
