@@ -224,6 +224,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ---
 
 **Built with ❤️ for the gaming community**
-=======
-# clan-manager
->>>>>>> 1ef89737ffbcf4d0ddcbd5ef3c2aca097c9d3ac6
+
+## 🚀 Live Demo
+
+Visit the live application: [https://clan-manager-gray.vercel.app](https://clan-manager-gray.vercel.app)
